@@ -7,19 +7,33 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h1>Rock Paper Scissors You vs Computer</h1>
+    <header>
+      <h1>Rock Paper Scissors — You vs Computer</h1>
+      <button id="theme-toggle">🌙 Dark Mode</button>
+    </header>
+
+    <!-- Difficulty Selector -->
+    <div class="difficulty-container">
+      <p>Select Difficulty:</p>
+      <button class="difficulty-btn active" data-level="easy">Easy</button>
+      <button class="difficulty-btn" data-level="medium">Medium</button>
+      <button class="difficulty-btn" data-level="hard">Hard</button>
+    </div>
+
+    <!-- Game Choices -->
     <div class="choices">
       <div class="choice" id="rock">
-        <img src="./images/rock.png" />
+        <img src="./images/rock.png" alt="Rock" />
       </div>
       <div class="choice" id="paper">
-        <img src="./images/paper.png" />
+        <img src="./images/paper.png" alt="Paper" />
       </div>
       <div class="choice" id="scissors">
-        <img src="./images/scissors.png" />
+        <img src="./images/scissors.png" alt="Scissors" />
       </div>
     </div>
 
+    <!-- Score Board -->
     <div class="score-board">
       <div class="score">
         <p id="user-score">0</p>
@@ -31,9 +45,20 @@
       </div>
     </div>
 
+    <!-- Message -->
     <div class="msg-container">
-      <p id="msg">Play your move</p>
+      <p id="msg">Play your move!</p>
     </div>
+
+    <!-- Reset -->
+    <button id="reset-btn">🔄 Reset Game</button>
+
+    <!-- Audio Effects -->
+    <audio id="win-sound" src="./sounds/win.mp3"></audio>
+    <audio id="lose-sound" src="./sounds/lose.mp3"></audio>
+    <audio id="draw-sound" src="./sounds/draw.mp3"></audio>
+    <audio id="click-sound" src="./sounds/click.mp3"></audio>
+
     <script src="app.js"></script>
   </body>
 </html>
